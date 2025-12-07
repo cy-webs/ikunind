@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菜鸽™食品</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff;
+            color: #333;
+        }
+
+        .top-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 20px;
+            background-color: #fad6a5;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 36px;
+            margin-right: 5px;
+        }
+
+        .logo .text {
+            font-size: 20px;
+            color: #000;
+        }
+
+        .nav-links a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .section {
+            padding: 40px 20px;
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            color: #ffffff;
+        }
+
+        .section-desc {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: #fdb347;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 16px;
+            display: inline-block;
+        }
+
+        .flex-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .flex-row img {
+            max-width: 45%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .stats {
+            margin-top: 20px;
+        }
+
+        .stats img {
+            max-width: 45%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .bg-beige {
+            background-color: #fad6a5;
+        }
+
+        .bg-gray {
+            background-color: #d9d9d9;
+        }
+
+        .bg-brown {
+            background-color: #8b4513;
+            color: #fff;
+        }
+
+        .bg-orange {
+            background-color: #ff9900;
+            color: #fff;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            padding: 30px 20px;
+            background-color: #f9f9f9;
+            color: #666;
+        }
+
+        .footer .col {
+            width: 150px;
+        }
+
+        .footer .col h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .footer .col p {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .footer .social {
+            display: flex;
+            gap: 10px;
+        }
+
+        .footer .social img {
+            width: 24px;
+            height: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top-nav">
+        <div class="logo">
+            <img src="ikun_logo.png" alt="ikun图标">
+            <div class="text">菜鸽™<br>食品</div>
+        </div>
+        <div class="nav-links">
+            <a href="index.html">首页</a>
+            <a href="shop.html">产品</a>
+        </div>
+    </div>
+
+    <div class="section bg-beige flex-row">
+        <div>
+            <div class="section-title"><h1>菜鸽™</h1><br><h1>菜鸽紫菜</h1></div>
+            <div class="section-desc"><h3>所有受到这种关系积极影响的人的共同幸福是我们所做一切的核心，我们尽一切努力为我们的ikun们制作美味健康的天然营养食品和零食。</h3></div>
+            <a href="shop.html" class="btn">立即购买</a>
+        </div>
+        <img src="shop-nori.bmp" alt="菜鸽紫菜产品图">
+    </div>
+
+    <div class="section bg-gray flex-row">
+        <div>
+            <div class="section-title" style="color: #333;">数据统计</div>
+            <div class="section-desc" style="color: #333;">菜鸽紫菜-统计</div>
+        </div>
+        <div class="stats">
+            <img src="shop-饼图.png" alt="好评顾客饼图">
+        </div>
+    </div>
+
+    <div class="section bg-brown flex-row">
+        <img src="shop-duck.bmp" alt="菜鸽正德食泥鸭产品图">
+        <div>
+            <div class="section-title"><h1>菜鸽™</h1><br><h1>正德食泥鸭</h1></div>
+            <div class="section-desc"><h3>因为我们的身后有许多ikun等着我们的零食，所以我们尽一切努力为ikun们制作美味健康的天然营养食品和零食</h3></div>
+            <a href="shop.html" class="btn">立即购买</a>
+        </div>
+    </div>
+
+    <div class="section bg-orange flex-row">
+        <div>
+            <div class="section-title">数据统计</div>
+            <div class="section-desc">正德食泥鸭-统计</div>
+        </div>
+        <div class="stats">
+            <img src="shop-饼图.png" alt="好评顾客饼图">
+        </div>
+    </div>
+
+    <!-- 底部信息 -->
+    <div class="footer">
+        <div class="col">
+            <img src="zft.jpg" alt="头像">
+        </div>
+        <div class="col">
+            <h3>关于我们</h3>
+            <p>我们的使命</p>
+            <p>我们正在招聘!</p>
+        </div>
+        <div class="col">
+            <h3>资源</h3>
+            <p>教程</p>
+            <p>品牌资产</p>
+        </div>
+        <div class="col">
+            <h3>联系我们</h3>
+            <p>appdata2023@yeah.net</p>
+        </div>
+    </div>
+</body>
+
+</html>
